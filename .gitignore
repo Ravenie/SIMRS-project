@@ -1,9 +1,4 @@
 
-# ==========================================
-# SIMRS - CodeIgniter 4
-# Git Ignore Configuration
-# ==========================================
-
 # Environment dan konfigurasi rahasia
 .env
 .env.*
