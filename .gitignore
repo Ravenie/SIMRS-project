@@ -1,0 +1,97 @@
+
+# ==========================================
+# SIMRS - CodeIgniter 4
+# Git Ignore Configuration
+# ==========================================
+
+# Environment dan konfigurasi rahasia
+.env
+.env.*
+!.env.example
+.php-version
+
+# Script lokal pembuatan admin
+/buat_admin.php
+
+# Dependencies Composer
+/vendor/
+
+# Database lokal dan backup
+*.sql
+*.sqlite
+*.sqlite3
+*.db
+
+# File arsip backup
+*.zip
+*.rar
+*.7z
+
+# Cache aplikasi
+/writable/cache/*
+!/writable/cache/index.html
+
+# Debugbar
+/writable/debugbar/*
+!/writable/debugbar/index.html
+
+# Log aplikasi
+/writable/logs/*
+!/writable/logs/index.html
+php_errors.log
+
+# Session
+/writable/session/*
+!/writable/session/index.html
+
+# Upload lokal
+/writable/uploads/*
+!/writable/uploads/index.html
+
+# Testing dan coverage
+/phpunit.xml
+.phpunit.cache/
+/build/
+/coverage/
+
+# Dokumentasi API hasil generate
+/api/
+
+# IDE dan editor
+.idea/
+.vscode/
+*.iml
+.phpintel
+
+# NetBeans
+/nbproject/
+/nbbuild/
+/nbdist/
+/nbactions.xml
+/nb-configuration.xml
+/.nb-gradle/
+
+# Sublime Text
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+.Trash-*
