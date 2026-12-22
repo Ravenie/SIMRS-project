@@ -222,7 +222,7 @@ Data untuk demonstrasi harus menggunakan data dummy atau sintetis. Aplikasi belu
 
 ## Pengembang
 
-**Ravenie**
+**Nathania Aurelia Priska, S.Kom**
 
 Sarjana Teknik Informatika
 
